@@ -98,7 +98,7 @@ builder.Services.AddDevExpressAI((config) => {
                         new LanguageInfo { Text = "German", Id = "de-DE" },
                         new LanguageInfo { Text = "Spanish", Id = "es-ES" }
                     })
-                    .EnableTranslation().EnableInlineTranslation)
+                    .EnableTranslation().EnableInlineTranslation())
         );
 });
 
